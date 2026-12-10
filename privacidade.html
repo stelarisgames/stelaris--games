@@ -1,5 +1,4 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Política de privacidade | Stelaris Games</title><meta name="robots" content="noindex"><style>:root{color-scheme:dark;--bg:#080B18;--bg2:#0e1431;--card:rgba(255,255,255,.045);--text:#F4F7FF;--muted:#A9B3D8;--purple:#9160F4;--purple2:#7A2FF2;--blue:#2764FF;--orange:#FF7A18;--orange2:#FF9140;--acc:#FF9140;--on-orange:#080B18;--line:rgba(134,80,243,.34);--glow1:rgba(122,47,242,.36);--glow2:rgba(255,122,24,.2);--grid:rgba(39,100,255,.1);--head:"Chakra Petch",system-ui,sans-serif;--body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif}
-@media(prefers-color-scheme:light){:root{color-scheme:light;--bg:#F4F7FF;--bg2:#E8ECFA;--card:#fff;--text:#080B18;--muted:#4a5275;--purple:#7A2FF2;--purple2:#7A2FF2;--blue:#2764FF;--acc:#B34700;--line:#d3cbf2;--glow1:rgba(122,47,242,.16);--glow2:rgba(255,122,24,.14);--grid:rgba(39,100,255,.07)}}
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Política de privacidade | Stelaris Games</title><meta name="robots" content="noindex"><style>:root{color-scheme:dark;--bg:#080B18;--bg2:#0e1431;--card:rgba(255,255,255,.05);--text:#F4F7FF;--muted:#A9B3D8;--purple:#9160F4;--purple2:#7A2FF2;--blue:#2764FF;--orange:#FF7A18;--orange2:#FF9140;--acc:#FF9140;--on-orange:#080B18;--line:rgba(134,80,243,.38);--glow1:rgba(122,47,242,.36);--glow2:rgba(255,122,24,.2);--grid:rgba(39,100,255,.1);--head:"Chakra Petch",system-ui,sans-serif;--body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.55 var(--body);-webkit-text-size-adjust:100%}
@@ -93,5 +92,35 @@ footer{padding:36px 0 120px;border-top:1px solid var(--line);color:var(--muted);
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line)}
 .sticky .btn{flex:1;min-height:48px}@media(min-width:900px){.sticky{display:none}footer{padding-bottom:36px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fan,.hot::after{animation:none}.btn,.card,.opt{transition:none}}
-</style></head><body><div class="wrap" style="padding:48px 0;max-width:760px"><p><a href="index.html">← Voltar ao site</a></p><h1>Política de privacidade</h1>
+
+/* ===== Galáxia ===== */
+body{background:#050814}
+#neb{position:fixed;inset:0;z-index:-3;background:linear-gradient(115deg,transparent 26%,rgba(145,96,244,.14) 46%,rgba(39,100,255,.12) 54%,transparent 74%),radial-gradient(900px 640px at 86% 6%,rgba(122,47,242,.42),transparent 62%),radial-gradient(820px 720px at 4% 42%,rgba(39,100,255,.30),transparent 64%),radial-gradient(760px 520px at 72% 88%,rgba(255,122,24,.17),transparent 64%),linear-gradient(180deg,#050818,#080B18 55%,#0a0f26);background-size:100% 100%,130% 130%,130% 130%,130% 130%,100% 100%;animation:drift 38s ease-in-out infinite alternate}
+@keyframes drift{from{background-position:0 0,0 0,0 0,0 0,0 0}to{background-position:0 0,7% 5%,-6% 4%,4% -6%,0 0}}
+#space{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;pointer-events:none}
+.planet{position:fixed;right:5vw;bottom:9vh;width:clamp(150px,19vw,290px);aspect-ratio:1;border-radius:50%;z-index:-2;opacity:.8;pointer-events:none;background:radial-gradient(circle at 30% 28%,#ffc18a,#ff7a18 34%,#7a2ff2 74%,#2764ff);box-shadow:inset -22px -22px 55px rgba(0,0,0,.55),0 0 90px rgba(122,47,242,.4)}
+.planet::before{content:"";position:absolute;left:-48%;top:30%;width:196%;height:40%;border-radius:50%;border:7px solid rgba(255,145,64,.45);border-left-color:rgba(145,96,244,.5);transform:rotate(-17deg);box-shadow:0 0 24px rgba(255,122,24,.25)}
+@media(max-width:899px){.planet{opacity:.5;right:-6vw;bottom:22vh}}
+.hero{background:transparent!important;border-bottom:1px solid rgba(134,80,243,.25)}
+.hero::before{opacity:.5}
+.trust,.alt,footer{background:rgba(8,11,24,.5)!important;backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
+.wizard{background:linear-gradient(160deg,rgba(255,255,255,.06),transparent),rgba(14,20,49,.82)!important;backdrop-filter:blur(8px)}
+.card,.dev,.hp{backdrop-filter:blur(6px)}
+/* ===== Barra flutuante ===== */
+header.top{position:sticky;top:10px;z-index:30;margin:10px auto 0;width:min(1200px,calc(100% - 24px));border-radius:22px;border:1px solid rgba(145,96,244,.55)!important;padding:10px 20px!important;background:rgba(14,20,52,.7)!important;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 20px 54px -22px rgba(122,47,242,.85)}
+header.top .wrap{width:100%}
+header.top .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--text)}
+header.top .brand img{height:64px!important;width:auto;filter:drop-shadow(0 0 16px rgba(145,96,244,.7))}
+header.top .tag{display:flex;flex-direction:column;line-height:1.15}
+header.top .tag b{font:700 18px "Chakra Petch",system-ui,sans-serif;letter-spacing:.02em}
+header.top .tag small{color:var(--muted);font-size:12.5px}
+header.top nav{gap:6px!important}
+header.top nav a{padding:9px 16px!important;border-radius:999px;border-bottom:0!important;font-size:15.5px;transition:background .2s}
+header.top nav a:hover{background:rgba(145,96,244,.2);color:#fff}
+header.top nav a[aria-current="page"]{background:linear-gradient(135deg,var(--blue),var(--purple2));color:#fff!important;box-shadow:0 8px 22px -8px rgba(122,47,242,.9)}
+header.top .cta{gap:9px;min-height:52px!important;padding:0 24px!important;font-size:1.02rem!important;animation:ctaP 3.2s ease-in-out infinite}
+@keyframes ctaP{0%,100%{box-shadow:0 8px 26px -8px #FF7A18}50%{box-shadow:0 8px 34px -4px #FF7A18,0 0 0 6px rgba(255,122,24,.13)}}
+@media(max-width:899px){header.top{border-radius:18px;padding:8px 12px!important}header.top .brand img{height:50px!important}header.top .tag{display:none}header.top .cta{min-height:44px!important;padding:0 16px!important;font-size:.95rem!important}header.top nav a{padding:7px 13px!important;font-size:14.5px}}
+@media(prefers-reduced-motion:reduce){header.top .cta,#neb{animation:none}}
+.pv{padding:56px 0 90px;max-width:760px}.pv h1{margin:18px 0 10px}.pv h2{margin:30px 0 8px;font-size:1.3rem}.pv p{color:var(--muted);margin:8px 0}.pv a{color:var(--acc)}</style></head><body><div id="neb"></div><div class="planet"></div><div class="wrap pv"><p><a href="index.html">← Voltar ao site</a></p><h1>Política de privacidade</h1>
 <p>A Stelaris Games (CNPJ 49.789.226/0001-02) respeita a sua privacidade e a LGPD (Lei nº 13.709/2018).</p><h2>Dados que coletamos</h2><p>Ao iniciar uma conversa pelo WhatsApp, recebemos as informações que você enviar (nome, telefone, aparelho e descrição do problema). O site também pode usar ferramentas de medição, como Google Tag Manager, Google Ads e Meta Pixel, que registram dados de navegação, como páginas visitadas e cliques.</p><h2>Como usamos</h2><p>Usamos os dados para responder ao seu pedido, realizar o orçamento e o serviço, e medir o desempenho dos nossos anúncios. Não vendemos seus dados.</p><h2>Seus direitos</h2><p>Você pode solicitar acesso, correção ou exclusão dos seus dados pelo WhatsApp (21) 99615-1748.</p><p><i>Texto-modelo: recomendamos revisão por um profissional jurídico.</i></p></div></body></html>
